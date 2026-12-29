@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة paper_download_mcp للغة APL
 
 مكتبة paper_download_mcp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `paper_download_mcp`.
